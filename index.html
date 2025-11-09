@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Server Script - Leaderstats Buku</title>
+  <style>
+    body {
+      font-family: Consolas, monospace;
+      background-color: #1e1e1e;
+      color: #d4d4d4;
+      padding: 20px;
+    }
+    pre {
+      background-color: #252526;
+      padding: 15px;
+      border-radius: 8px;
+      overflow-x: auto;
+    }
+    code {
+      color: #9cdcfe;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Roblox ServerScript – Leaderstats Buku</h2>
+  <pre><code>
+game.Players.PlayerAdded:Connect(function(player)
+	local stats = Instance.new("Folder")
+	stats.Name = "leaderstats"
+	stats.Parent = player
+
+	local buku = Instance.new("IntValue")
+	buku.Name = "Buku"
+	buku.Value = 0
+	buku.Parent = stats
+end)
+  </code></pre>
+
+</body>
+</html>
